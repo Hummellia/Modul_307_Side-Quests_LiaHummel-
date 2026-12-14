@@ -1,7 +1,7 @@
 <?php
 
-// Pfad zur SQLite-Datenbank ausserhalb des Webseitenordners.
-$pfad = dirname(__DIR__) . "/sidequests.db";
+// Die SQLite-Datenbank liegt neben dieser PHP-Datei im Projektordner.
+$pfad = __DIR__ . "/sidequests.db";
 
 // Verbindung zur Datenbank herstellen.
 $db = new PDO("sqlite:" . $pfad);
