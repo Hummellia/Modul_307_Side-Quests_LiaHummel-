@@ -1,3 +1,247 @@
+/* GRUNDLAGE */
 * {
-    background-color: aqua;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f1e9;
+    color: #182d29;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+main {
+    max-width: 1040px;
+    margin: auto;
+    padding: 45px 22px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+small, .eyebrow {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.05;
+    margin: 12px 0;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.intro {
+    max-width: 580px;
+    color: #52645d;
+}
+
+/* LAYOUT */
+.layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #d9dfd5;
+    border-radius: 22px;
+    padding: 26px;
+    margin-bottom: 22px;
+}
+
+label, legend {
+    font-weight: 650;
+}
+
+label {
+    display: block;
+    margin: 0 0 7px;
+}
+
+/* FORMULAR */
+input, select {
+    font: inherit;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #acbab1;
+    border-radius: 10px;
+    background: white;
+    color: inherit;
+}
+
+input:focus,
+select:focus,
+button:focus-visible {
+    outline: 3px solid #b6d975;
+    outline-offset: 3px;
+}
+
+.field {
+    margin-bottom: 21px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 23px;
+}
+
+legend {
+    margin-bottom: 10px;
+}
+
+/* AUSWAHLEN */
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.choice {
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f0f4eb;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0;
+}
+
+.choice input {
+    width: auto;
+    accent-color: #28533d;
+}
+
+.map {
+    background: repeating-linear-gradient(
+        35deg,
+        #e9efdf 0 35px,
+        #dce7d4 35px 39px,
+        #e9efdf 39px 80px
+    );
+
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 10px;
+}
+
+.map select {
+    box-shadow: 0 4px 20px #18382d15;
+}
+
+.hint {
+    font-size: 13px;
+    color: #607067;
+    margin: 7px 0;
+}
+
+/* BUTTONS */
+button {
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    background: #234c39;
+    color: white;
+    border: 0;
+    border-radius: 12px;
+    padding: 14px 18px;
+    width: 100%;
+}
+
+button:hover {
+    background: #31684d;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+/* FORTSCHRITT */
+.stats {
+    display: flex;
+    gap: 24px;
+    margin: 20px 0;
+}
+
+.stats strong {
+    display: block;
+    font-size: 30px;
+}
+
+.stats span {
+    font-size: 13px;
+    color: #607067;
+}
+
+.badge {
+    display: inline-block;
+    background: #e2efca;
+    padding: 5px 12px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* RANKING */
+ol {
+    padding-left: 23px;
+}
+
+li {
+    padding: 8px 0;
+    border-bottom: 1px solid #edf0e9;
+}
+
+li span {
+    float: right;
+}
+
+.notice {
+    font-size: 13px;
+    color: #607067;
+}
+
+#result {
+    scroll-margin-top: 24px;
+}
+
+#result h2 {
+    margin-top: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* SMARTPHONE */
+@media (max-width: 740px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding-top: 26px;
+    }
 }
